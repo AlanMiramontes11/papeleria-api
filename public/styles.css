@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  max-width: 1000px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #2f80ed;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.indicadores {
+  display: flex;
+  gap: 15px;
+  justify-content: space-around;
+}
+
+.indicadores div {
+  background: #eef3ff;
+  padding: 15px;
+  border-radius: 10px;
+  width: 30%;
+  text-align: center;
+}
+
+.ia {
+  border-left: 6px solid #2f80ed;
+}
+
+.barra {
+  margin-top: 20px;
+  background: #ddd;
+  height: 25px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#barraCriticos {
+  height: 100%;
+  width: 0%;
+  background: #e74c3c;
+  transition: 0.5s;
+}
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 25%;
+}
+
+button {
+  padding: 10px 15px;
+  background: #2f80ed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.btn-eliminar {
+  background: #e74c3c;
+}

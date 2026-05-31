@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Control de Inventario de Papelería</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Control de Inventario de Papelería</h1>
+
+<section class="card">
+  <h2>Agregar / actualizar producto</h2>
+
+  <input type="hidden" id="productoId">
+
+  <input type="text" id="nombre" placeholder="Nombre del producto">
+  <input type="number" id="precio" placeholder="Precio">
+  <input type="number" id="stock" placeholder="Stock">
+
+  <button onclick="guardarProducto()">Guardar producto</button>
+  <button onclick="limpiarFormulario()">Limpiar</button>
+</section>
+
+<section class="card">
+  <h2>Datos obtenidos desde la API</h2>
+  <p id="estado">Cargando productos...</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Producto</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tablaProductos"></tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2>Datos actualizados en tiempo real</h2>
+  <p>Última actualización: <span id="ultimaActualizacion">---</span></p>
+  <h3>Total de productos: <span id="totalProductos">0</span></h3>
+</section>
+
+<section class="card ia">
+  <h2>Resultado procesado mediante IA</h2>
+
+  <div class="indicadores">
+    <div>
+      <h3>Productos críticos</h3>
+      <p id="productosCriticos">0</p>
+    </div>
+
+    <div>
+      <h3>Valor total inventario</h3>
+      <p id="valorInventario">$0</p>
+    </div>
+
+    <div>
+      <h3>Recomendación IA</h3>
+      <p id="recomendacionIA">---</p>
+    </div>
+  </div>
+
+  <div class="barra">
+    <div id="barraCriticos"></div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

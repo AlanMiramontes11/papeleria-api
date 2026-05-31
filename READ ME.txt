@@ -1,0 +1,39 @@
+API Papelería
+
+API REST desarrollada con Node.js, Express, PostgreSQL y Sequelize, que permite gestionar productos de una papelería mediante operaciones CRUD (Crear, Leer, Actualizar y Eliminar).
+
+Tecnologías utilizadas:
+Node.js
+Express
+PostgreSQL
+Sequelize (ORM)
+Docker
+Postman (pruebas)
+
+Instalación
+1. Clonar proyecto
+git clone <url-del-repo>
+cd papeleria-api
+2. Instalar dependencias
+npm installVariables de entorno
+
+Crear archivo .env con:
+
+PORT=3000
+
+DB_NAME=papeleria_db
+DB_USER=postgres
+DB_PASSWORD=123456
+DB_HOST=localhost
+DB_PORT=5432
+
+Uso con Docker
+Levantar contenedores
+docker compose up --build
+En segundo plano
+docker compose up -d
+Detener
+docker compose down
+
+
+NOTA PERSONAL: El proyecto necesita dos contenedores, uno donde se haga la conexion con PostgreSQL y el otro donde se aloja el proyecto para el puerto, asegurate de conectar los dos contenedores para su funcionamiento
